@@ -1,0 +1,15 @@
+@echo off
+rem Shared settings: keep every cache/temp file on this drive (D:\Voices), never C:
+set "VOICES=%~dp0"
+set "VOICES=%VOICES:~0,-1%"
+set "HF_HOME=%VOICES%\cache\hf"
+set "MODELSCOPE_CACHE=%VOICES%\cache\modelscope"
+set "TORCH_HOME=%VOICES%\cache\torch"
+set "PIP_CACHE_DIR=%VOICES%\cache\pip"
+set "GRADIO_TEMP_DIR=%VOICES%\cache\gradio"
+set "TEMP=%VOICES%\cache\tmp"
+set "TMP=%VOICES%\cache\tmp"
+set "HF_HUB_DISABLE_SYMLINKS_WARNING=1"
+set "PYTHONIOENCODING=utf-8"
+if not exist "%TEMP%" mkdir "%TEMP%"
+if not exist "%GRADIO_TEMP_DIR%" mkdir "%GRADIO_TEMP_DIR%"

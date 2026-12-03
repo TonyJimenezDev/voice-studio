@@ -1,0 +1,16 @@
+# Large / machine-specific (recreated by setup.bat)
+venv/
+models/
+cache/
+
+# Personal content
+outputs/
+voices/
+reference_voices/
+
+# Local notes for Claude Code (kept private)
+CLAUDE.md
+.claude/
+
+__pycache__/
+*.pyc
